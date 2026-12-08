@@ -107,7 +107,7 @@ per 50-min session
 
 ### Telehealth
 
-All sessions are via secure video. No commute, no waiting room, no rearranging your day around an office. Available to clients in [California](san-francisco-therapist.html) and [Florida](florida-therapist.html), from wherever you happen to be.
+Sessions are by secure video. No commute, no waiting room, no rearranging your day around an office. Available to clients in [California](san-francisco-therapist.html) and [Florida](florida-therapist.html), from wherever you happen to be. In-person sessions in San Francisco are by arrangement.
 
 CA & FL
 

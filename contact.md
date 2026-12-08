@@ -53,7 +53,7 @@ San Francisco, CA 94104
 [dianachutherapy@gmail.com](mailto:dianachutherapy@gmail.com)
 [View on Google](https://maps.app.goo.gl/k6buwuiUTb67ae9i8)
 
-Sessions are conducted via secure telehealth. The office address is for billing and correspondence.
+Sessions are by secure telehealth. In-person sessions at this office are by arrangement.
 
 Important Note
 

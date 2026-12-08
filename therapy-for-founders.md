@@ -178,7 +178,7 @@ Yes. Nothing is disclosed to any third party without your explicit written conse
 
 Can therapy fit around a founder's schedule?
 
-Early morning and evening sessions are available. All sessions are telehealth over HIPAA-compliant video. A 50-minute weekly or bi-weekly session is usually the simplest way to integrate the work into a demanding schedule.
+Early morning and evening sessions are available. Sessions are telehealth over HIPAA-compliant video, with in-person sessions in San Francisco by arrangement. A 50-minute weekly or bi-weekly session is usually the simplest way to integrate the work into a demanding schedule.
 
 What about after a raise, an exit, or a transition between companies?
 
@@ -197,4 +197,4 @@ Book a free 20-minute consultation. We'll talk through what you're looking for a
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

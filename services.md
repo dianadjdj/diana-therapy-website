@@ -9,7 +9,7 @@ Services
 
 ## Therapy That Meets You Where You Are.
 
-All sessions are conducted via secure telehealth. Available to clients located in California and Florida.
+Sessions are by secure telehealth for clients located in California and Florida. In-person sessions in San Francisco are by arrangement.
 
 Service 01
 
@@ -111,7 +111,7 @@ How It Works
 
 ## Therapy, From Anywhere in California or Florida
 
-All sessions are conducted virtually via a secure, HIPAA-compliant video platform. No commute, no waiting room, just focused, private time wherever you are in California or Florida.
+Sessions are conducted virtually via a secure, HIPAA-compliant video platform. No commute, no waiting room, just focused, private time wherever you are in California or Florida.
 
 ### HIPAA-Compliant
 
@@ -133,7 +133,7 @@ Where We Work
 
 ## Serving California and Florida
 
-Diana is actively licensed in both states. All sessions are held via telehealth. You must be physically located in California or Florida at the time of each session.
+Diana is actively licensed in both states. Sessions are held via telehealth, with in-person sessions in San Francisco by arrangement. You must be physically located in California or Florida at the time of each session.
 
 ### [San Francisco Bay Area](san-francisco-therapist.html)
 
@@ -152,4 +152,4 @@ Book a free 20-minute consultation. We'll talk through what you're looking for a
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

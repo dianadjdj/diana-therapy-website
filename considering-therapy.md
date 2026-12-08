@@ -75,4 +75,4 @@ A free 20-minute consultation. No paperwork beforehand, no commitment after. We 
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

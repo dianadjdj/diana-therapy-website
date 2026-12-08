@@ -75,7 +75,7 @@ Why Telehealth Makes Sense Here
 
 Anyone who has navigated the 101 at 5pm or tried to park in Hayes Valley knows that adding a cross-town appointment to a full day is its own kind of stress. Telehealth removes that friction entirely. Sessions happen from wherever you are: your home office, a quiet hotel room between meetings, wherever you have thirty seconds of privacy and a stable connection.
 
-The Bay Area is also a place where discretion matters. Telehealth means no shared waiting rooms, no chance encounters, and no overhead of physically appearing at an office. For executives and founders who are visible in their communities, that matters. All sessions use a HIPAA-compliant video platform. Visit the [services page](services.html) for full details on how sessions work.
+The Bay Area is also a place where discretion matters. Telehealth means no shared waiting rooms, no chance encounters, and no overhead of physically appearing at an office. For executives and founders who are visible in their communities, that matters. Video sessions use a HIPAA-compliant platform. In-person sessions at the Market Street office are by arrangement. Visit the [services page](services.html) for full details on how sessions work.
 
 About Diana
 
@@ -114,4 +114,4 @@ Book a free 20-minute consultation. We'll talk through what you're looking for a
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

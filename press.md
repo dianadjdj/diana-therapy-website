@@ -72,7 +72,7 @@ Facts to check
 | Credential | Registered Drama Therapist, RDT #659 |
 | Education | MA Counseling Psychology, California Institute of Integral Studies |
 | Stanford | Executive coach and Interpersonal Dynamics Facilitator, Stanford Graduate School of Business |
-| Therapy practice | Diana Chu Therapy, telehealth only, California and Florida |
+| Therapy practice | Diana Chu Therapy, online across California and Florida, in-person sessions in San Francisco by arrangement |
 | Coaching practice | Refactor=EQ, [refactoreq.com](https://refactoreq.com), founders and founder couples |
 | Based in | San Francisco |
 | Languages | English, Cantonese |

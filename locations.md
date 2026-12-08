@@ -9,7 +9,7 @@ Locations
 
 ## Where I Work.
 
-Telehealth therapy across California and Florida. All sessions are virtual, which means geography shapes context, not access.
+Telehealth therapy across California and Florida. Sessions are virtual, which means geography shapes context, not access. In-person sessions in San Francisco are by arrangement.
 
 How Telehealth Licensing Works
 
@@ -19,7 +19,7 @@ Therapy licensure in the United States is governed at the state level. A license
 
 For clients who split time between the two states, this works cleanly. What matters is where you are physically located during the session, not your primary residence. If you are in California or Florida when we meet, we are in compliance.
 
-All sessions use a HIPAA-compliant video platform. The session quality is identical regardless of where you happen to be that day. For the full case for telehealth and the research on outcomes, see [the case for telehealth](blog/telehealth-therapy-executives.html).
+Video sessions use a HIPAA-compliant platform. The session quality is identical regardless of where you happen to be that day. For the full case for telehealth and the research on outcomes, see [the case for telehealth](blog/telehealth-therapy-executives.html).
 
 California
 
@@ -92,4 +92,4 @@ Book a free 20-minute consultation. We will talk through what you are looking fo
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

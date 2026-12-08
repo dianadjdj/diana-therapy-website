@@ -9,7 +9,7 @@ California
 
 ## California Locations.
 
-Telehealth therapy across the state. All sessions are virtual, so geography shapes context, not access.
+Telehealth therapy across the state. Sessions are virtual, so geography shapes context, not access. In-person sessions in San Francisco are by arrangement.
 
 ## [San Francisco & the Bay Area](san-francisco-therapist.html)
 
@@ -42,4 +42,4 @@ Book a free 20-minute consultation. We'll talk through what you're looking for a
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

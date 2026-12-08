@@ -74,7 +74,7 @@ At a Glance
 | Faculty role | Interpersonal Dynamics Facilitator, Stanford Graduate School of Business |
 | Individual session | $600, 50 minutes |
 | Couples session | $630, 50 minutes |
-| Format | Secure video only, no in-person sessions |
+| Format | Secure video across California and Florida. In-person sessions in San Francisco by arrangement. |
 | Client location | California or Florida at time of session |
 | Insurance | Out of network, superbill on request |
 | Consultation | Free, 20 minutes |

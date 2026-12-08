@@ -1,6 +1,6 @@
 # Therapist for Tech Executives, CA and FL | Diana Chu, LMFT
 
-> Therapy for tech executives, founders, and venture-backed CEOs. Licensed in California and Florida, secure video only, $600 a session. Free 20-minute consult.
+> Therapy for tech executives, founders, and venture-backed CEOs. Licensed in California and Florida, secure video, $600 a session. Free 20-minute consult.
 
 Canonical URL: https://dianachutherapy.com/therapy-for-tech-executives.html
 
@@ -9,7 +9,7 @@ Tech Executives
 
 ## Therapy for Tech Executives.
 
-Diana Chu is a licensed therapist for tech executives, startup founders, and venture-backed CEOs in California and Florida. Secure video only. $600 per 50-minute session. Licensed in both states, not registered.
+Diana Chu is a licensed therapist for tech executives, startup founders, and venture-backed CEOs in California and Florida. Secure video, or in person in San Francisco by arrangement. $600 per 50-minute session. Licensed in both states, not registered.
 
 [Book a Free Consultation →](contact.html)
 
@@ -31,7 +31,7 @@ $600
 
 per 50-minute session
 
-Secure video only
+Secure video, or in person in San Francisco by arrangement
 
 Licensed in California (LMFT #105546)
 
@@ -140,4 +140,4 @@ Book a free consultation. We talk about what is happening and whether working to
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Secure video only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement

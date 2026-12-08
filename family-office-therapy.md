@@ -153,7 +153,7 @@ Yes. Adult next-generation members often bring their own version of identity and
 
 Is any in-person or travel work available?
 
-Sessions are telehealth only. Clients must be physically located in California or Florida at the time of session.
+Sessions are by telehealth, with in-person sessions in San Francisco by arrangement. Clients must be physically located in California or Florida at the time of session.
 
 How does confidentiality work when multiple family members are in therapy with Diana?
 

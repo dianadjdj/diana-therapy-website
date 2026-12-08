@@ -138,4 +138,4 @@ Book a free 20-minute consultation. We'll talk through what you're looking for a
 [Book a Free Consultation →](contact.html)
 [Read the FAQ](faq.html)
 
-No commitment required  ·  Telehealth only  ·  California & Florida
+No commitment required  ·  Online across California & Florida  ·  In person in San Francisco by arrangement
