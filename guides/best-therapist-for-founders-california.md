@@ -35,7 +35,7 @@ Four criteria carry most of the weight.
 
 ### Active California licensure
 
-Therapy in California is regulated by two boards. The [California Board of Behavioral Sciences](https://www.bbs.ca.gov/consumers/lic_lookup.html) licenses LMFTs, LCSWs, and LPCCs. The [California Department of Consumer Affairs](https://search.dca.ca.gov/) license search covers psychologists (PhDs and PsyDs) in addition to BBS licensees. Any clinician you are considering should have a current license visible in one of those lookups, with no open disciplinary actions. Unlicensed life coaches, unlicensed therapists from out of state, and uncredentialed "founder coaches" calling themselves therapists do not count.
+Therapy in California is regulated by two boards. The [California Board of Behavioral Sciences](https://www.bbs.ca.gov/) licenses LMFTs, LCSWs, and LPCCs. The [California Department of Consumer Affairs](https://search.dca.ca.gov/) license search covers psychologists (PhDs and PsyDs) in addition to BBS licensees. Any clinician you are considering should have a current license visible in one of those lookups, with no open disciplinary actions. Unlicensed life coaches, unlicensed therapists from out of state, and uncredentialed "founder coaches" calling themselves therapists do not count.
 
 The specific license type matters less than many people assume. LMFTs, LCSWs, LPCCs, and licensed psychologists all practice psychotherapy in California. Training curricula differ. A psychologist has more training in assessment; an LMFT has more training in relational and systems work; an LCSW has more training in case management and systems navigation; an LPCC falls between an LMFT and an LCSW. None of those distinctions predict quality. Individual clinician variance matters more than license type.
 
@@ -155,7 +155,7 @@ Not strictly, but it shortens the runway. A founder-specialized therapist does n
 
 What credentials should a founder's therapist have in California?
 
-An active California license as an LMFT, LCSW, LPCC, or licensed psychologist (PhD or PsyD). Verify on the [California Board of Behavioral Sciences](https://www.bbs.ca.gov/consumers/lic_lookup.html) or Board of Psychology license lookup. Prefer clinicians with evidence-based training in what founders most often bring in: anxiety, burnout, trauma, couples work.
+An active California license as an LMFT, LCSW, LPCC, or licensed psychologist (PhD or PsyD). Verify on the [California Board of Behavioral Sciences](https://www.bbs.ca.gov/) or Board of Psychology license lookup. Prefer clinicians with evidence-based training in what founders most often bring in: anxiety, burnout, trauma, couples work.
 
 Is it better to see a coach or a therapist as a founder?
 
