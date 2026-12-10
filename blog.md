@@ -172,6 +172,15 @@ A version of perfectionism that drives results. Another that quietly dismantles 
 
 [Read Article →](blog/perfectionism-high-achievers.html)
 
+Executive Mental Health
+December 2026
+
+### [After the IPO: What Sudden Wealth Does Not Change](blog/sudden-wealth-after-ipo.html)
+
+Thousands of people in San Francisco came into money when Anthropic went public. On the first year, on whether it feels earned, on couples, and on the things the money leaves where they were.
+
+[Read Article →](blog/sudden-wealth-after-ipo.html)
+
 Cluster
 
 ## Founder couples.

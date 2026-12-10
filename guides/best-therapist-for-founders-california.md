@@ -11,6 +11,8 @@ April 2026
 
 12 min read
 
+Updated December 2026
+
 ## Best Therapist for Founders in California: What to Look For
 
 Written for founders who have either never been to therapy or tried it and found it generic. What to evaluate, what to avoid, and how to narrow the field without starting from scratch.
