@@ -82,4 +82,20 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
+# AI search and fetch crawlers named in vendor docs (added 2026-12-10)
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: Amzn-SearchBot
+Allow: /
+
+User-agent: Amzn-User
+Allow: /
+
 Sitemap: https://dianachutherapy.com/sitemap.xml
