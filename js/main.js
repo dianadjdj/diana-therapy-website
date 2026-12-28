@@ -523,24 +523,3 @@ function initNewsletterForm() {
     }
   });
 }
-
-/* ── OFFICE MAP: loads from Google only when the visitor asks ── */
-(function () {
-  const btn = document.querySelector('.contact-map-card__load');
-  if (!btn) return;
-  btn.addEventListener('click', () => {
-    const box = btn.parentElement;
-    const frame = document.createElement('iframe');
-    frame.title = btn.dataset.mapTitle;
-    frame.src = btn.dataset.mapSrc;
-    frame.width = '100%';
-    frame.height = '260';
-    frame.style.cssText = 'border:0;display:block;';
-    frame.setAttribute('allowfullscreen', '');
-    frame.setAttribute('referrerpolicy', 'no-referrer');
-    frame.tabIndex = 0;
-    box.classList.remove('contact-map-card__map--ask');
-    box.replaceChildren(frame);
-    frame.focus();
-  });
-})();

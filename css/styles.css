@@ -2035,26 +2035,6 @@ h1, h2, h3, h4 {
   width: 100%;
   line-height: 0;
 }
-.contact-map-card__map--ask {
-  min-height: 260px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  padding: 24px;
-  background: var(--warm-white);
-  border-bottom: 1px solid rgba(44,36,22,0.1);
-  line-height: 1.5;
-  text-align: center;
-}
-.contact-map-card__ask-note {
-  margin: 0;
-  max-width: 34ch;
-  font-family: var(--font-sans);
-  font-size: 13px;
-  color: var(--dark);
-}
 .contact-map-card__info {
   padding: 20px 24px;
   display: flex;

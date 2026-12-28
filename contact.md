@@ -45,10 +45,6 @@ Office & Contact
 
 ## Find Us
 
-Show the map
-
-The map comes from Google Maps. It loads only when you ask for it.
-
 **Diana Chu Therapy**
 582 Market St., Suite 2004
 San Francisco, CA 94104
